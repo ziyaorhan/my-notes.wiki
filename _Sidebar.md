@@ -1,6 +1,6 @@
-Giriş
-Linux
-Python
-.Net Core
-Angular
-Flutter
+* Giriş
+* Linux
+* Python
+* .Net Core
+* Angular
+* Flutter
