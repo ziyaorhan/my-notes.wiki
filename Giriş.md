@@ -1,1 +1,0 @@
-giriş notları gelecek
