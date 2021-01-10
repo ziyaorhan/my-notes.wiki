@@ -1,4 +1,5 @@
 * ### Linux
-  * [Linux Giriş](../wiki/Linux)
-  * Komut Satırı
+  * [Includes](../wiki/Linux-Includes)
+  * [Shell](../wiki/The-Shell)
+  * [Command Line](../wiki/Command-Line)
 
