@@ -1,4 +1,4 @@
 * ### Linux
-  * [Linux Giriş](/Linux)
+  * [Linux Giriş](../Linux)
   * Komut Satırı
 
