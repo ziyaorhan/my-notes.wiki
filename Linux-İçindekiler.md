@@ -1,1 +1,0 @@
-buraya içindekiler listesi gelecek
