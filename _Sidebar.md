@@ -1,4 +1,4 @@
 * ### Linux
-  * [Linux Giriş](https://github.com/ziyaorhan/MyNotes.wiki.git)
+  * [Linux Giriş](/Linux)
   * Komut Satırı
 
