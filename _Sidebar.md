@@ -1,6 +1,4 @@
-* Giriş
-* Linux
-* Python
-* .Net Core
-* Angular
-* Flutter
+* ### Linux
+  * [Linux Giriş](https://github.com/ziyaorhan/MyNotes.wiki.git)
+  * Komut Satırı
+
