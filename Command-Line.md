@@ -14,3 +14,4 @@ Linux'ta kullanılan temel komut satırları:
 
 ### whoami
 
+# [⬅️](../wiki/The-Shell)  [➡️]() 
