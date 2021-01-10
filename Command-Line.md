@@ -1,4 +1,4 @@
-# Command Line (Komut Satırları)
+# Command Line
 
 Linux'ta kullanılan temel komut satırları:
 
@@ -6,9 +6,9 @@ Linux'ta kullanılan temel komut satırları:
 2. [date](#date)
 3. [whoami](#whoami)
 
-### echo
+### echo 
 
-
+# [⬆️](#command-line)
 ### date
 
 
