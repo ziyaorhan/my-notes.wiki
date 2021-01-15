@@ -7,6 +7,7 @@ Linux'ta kullanılan temel komut satırları:
 3. [whoami](#whoami)
 4. [pwd](#pwd)
 5. [cd](#cd)
+6. [ls](#ls)
 
 ### echo 
 Türden bağımsız değişken metinlerini ekrana yazdırmaya yarar. 
@@ -54,7 +55,7 @@ burada /home dizininin root dizinin içinde yer aldığını ve slash simgesinin
 # [⬆️](#command-line)
 
 ### cd
-**Change Directory** cd komutu ile istediğimiz dizine gidebilir, dizinler arasında gezinebiliriz. Bir önceki komutta path'in neyi ifade ettiğini belirtmiştik. Bir path mutlak(salt, absolute) ve göreli(relative) olmak üzere iki şekilde ifade edilebilir.  Mesela;  kök dizininden itibaren, hiyerarşik olarak, sırasıyla `/home/ziya/Belgeler/Fizik` dizinine gitmek istediğimizi farzedelim. Eğer şuanda kök dizininde bulunuyorsak hedef dizine gidebilmek için biraz önce yazdığımız path'i kullanmalıyız. Buna **absolute path** denir. Ancak şuanda ziya dizininde isek hedef dizine gitmek için path'in tamamını kullanmamıza gerek yoktur. Sadece `Belgeler/Fizik` path'ini kullanmamız yeterli olacaktır. Buna da **relative path** denir. 
+**Change Directory** cd komutu ile istediğimiz dizine gidebilir, dizinler arasında gezinebiliriz. Bir önceki komutta path'in neyi ifade ettiğini belirtmiştik. Bir path mutlak(salt, absolute) ve göreli(relative) olmak üzere iki şekilde ifade edilebilir.  Mesela;  kök dizininden itibaren, hiyerarşik olarak sırasıyla; home, ziya, Belgeler içerisindeki Fizik dizinine gitmek istediğimizi farzedelim. Eğer şuanda kök dizininde bulunuyorsak Fizik dizinine gidebilmek için `/home/ziya/Belgeler/Fizik` path'ini kullanmalıyız. Buna **absolute path** denir. Ancak şuanda ziya dizininde isek hedef dizine gitmek için path'in tamamını kullanmamıza gerek yoktur. Sadece `Belgeler/Fizik` path'ini kullanmamız yeterli olacaktır. Buna da **relative path** denir. 
 ```bash
 ziya@zy-pc:~$ cd /home/ziya/Belgeler/Fizik
 ziya@zy-pc:~/Belgeler/Fizik$
@@ -97,4 +98,11 @@ ziya@zy-pc:~$
 
 # [⬆️](#command-line)
 
+### ls
+**List Directories** `cd` komutu ile dizinler arasında dolaşabiliyorduk. Herhangi bir dizinde nelerin bulunduğunu görebilmek için ise `ls` komutunu kullanırız. `ls` komutu bir dizindeki alt dizinleri ve dosyaları listeler.
+#### <u>**Not:**</u> 
+Komut satırlarının yanında yer alan karakterler **_flags, arguments, options_** gibi farklı isimlerle adlandırılır. İlgili komutun farklı biçimlerde kullanılmasını sağlar.
+
+
+# [⬆️](#command-line)
 # [⬅️](../wiki/The-Shell)  [➡️]() 
